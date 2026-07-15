@@ -1,0 +1,43 @@
+{
+  "getTicketFields": {
+    "schema": {
+      "method": "GET",
+      "host": "<%= iparam.freshdesk_subdomain %>.freshdesk.com",
+      "path": "/api/v2/ticket_fields",
+      "headers": {
+        "Authorization": "Basic <%= encode(iparam.freshdesk_api_key) %>",
+        "Content-Type": "application/json"
+      }
+    }
+  },
+  "getUnresolvedTickets": {
+    "schema": {
+      "method": "GET",
+      "host": "<%= iparam.freshdesk_subdomain %>.freshdesk.com",
+      "path": "/api/v2/search/tickets",
+      "headers": {
+        "Authorization": "Basic <%= encode(iparam.freshdesk_api_key) %>",
+        "Content-Type": "application/json"
+      },
+      "query": {
+        "query": "<%= context.query %>",
+        "page": "<%= context.page %>"
+      }
+    }
+  },
+  "getCompanies": {
+    "schema": {
+      "method": "GET",
+      "host": "<%= iparam.freshdesk_subdomain %>.freshdesk.com",
+      "path": "/api/v2/companies",
+      "headers": {
+        "Authorization": "Basic <%= encode(iparam.freshdesk_api_key) %>",
+        "Content-Type": "application/json"
+      },
+      "query": {
+        "per_page": "100",
+        "page": "<%= context.page %>"
+      }
+    }
+  }
+}

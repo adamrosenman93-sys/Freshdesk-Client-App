@@ -1,0 +1,15 @@
+{
+  "freshdesk_subdomain": {
+    "display_name": "Freshdesk subdomain",
+    "description": "The X in X.freshdesk.com",
+    "type": "text",
+    "required": true
+  },
+  "freshdesk_api_key": {
+    "display_name": "Freshdesk API key",
+    "description": "API key of an agent who can view all tickets and companies (Profile Settings > View API Key)",
+    "type": "text",
+    "secure": true,
+    "required": true
+  }
+}

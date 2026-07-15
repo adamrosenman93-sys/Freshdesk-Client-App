@@ -1,0 +1,111 @@
+html {
+  box-sizing: border-box;
+}
+
+*,
+*:after,
+*::before {
+  box-sizing: inherit;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  margin: 0;
+  color: #2f3941;
+}
+
+.main {
+  display: flex;
+  flex-flow: column;
+  padding: 24px 32px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.header h1 {
+  font-size: 20px;
+  margin: 0 0 4px;
+}
+
+.summary {
+  margin: 0;
+  color: #6a7580;
+  font-size: 13px;
+}
+
+.banner {
+  background: #fff4e5;
+  border: 1px solid #ffd8a8;
+  color: #7a4b00;
+  padding: 8px 12px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+  font-size: 13px;
+}
+
+.state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 48px 0;
+  color: #6a7580;
+}
+
+#error #errorText {
+  color: #c0392b;
+}
+
+.group-title {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.ticket-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 4px;
+  border-bottom: 1px solid #eef0f2;
+  font-size: 13px;
+}
+
+.ticket-row:last-child {
+  border-bottom: none;
+}
+
+.ticket-id {
+  color: #6a7580;
+  min-width: 48px;
+}
+
+.ticket-subject {
+  flex: 1;
+  color: #2f3941;
+  text-decoration: none;
+}
+
+.ticket-subject:hover {
+  text-decoration: underline;
+}
+
+.ticket-status {
+  min-width: 90px;
+  color: #6a7580;
+  font-size: 12px;
+}
+
+.ticket-date {
+  min-width: 90px;
+  color: #6a7580;
+  font-size: 12px;
+  text-align: right;
+}
